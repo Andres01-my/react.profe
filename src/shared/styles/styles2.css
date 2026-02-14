@@ -1,0 +1,103 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f4f5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor principal */
+.container {
+    background-color: #ffffff;
+    width: 90%;
+    max-width: 500px;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* Título */
+h1 {
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 10px;
+}
+
+/* Subtítulo */
+.subtitle {
+    color: #6b7280;
+    margin-bottom: 25px;
+}
+
+/* Grupo de checkboxes */
+.checkbox-group {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+/* Estilo dinámico para los checkboxes */
+.checkbox-group label {
+    display: block;
+    margin-bottom: 8px;
+    cursor: pointer;
+    color: #374151;
+}
+
+/* Botón principal */
+.primary-btn {
+    background-color: #111827;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+    background-color: #374151;
+    transform: translateY(-2px);
+}
+
+/* Caja de resultados */
+.output-box {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    color: #374151;
+    min-height: 40px;
+}
+
+/* Botón secundario */
+.footer {
+    margin-top: 20px;
+}
+
+.secondary-btn {
+    background-color: transparent;
+    border: 1px solid #d1d5db;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.secondary-btn:hover {
+    background-color: #e5e7eb;
+}
+

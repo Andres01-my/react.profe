@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 3: Callback</title>
+
+    <!-- Enlace al archivo CSS -->
+    <link rel="stylesheet" href="styles2.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Callback</h1>
+        <p class="subtitle">Selecciona un país:</p>
+
+        <form id="countryForm" autocomplete="off">
+            <input type="hidden" id="countryId" />
+            <div class="mb-3">
+                <label class="form-label">País</label>
+                <select class="form-control" id="pais" required>
+                    <option value="">Selecciona un país</option>
+                </select>
+            </div>
+            <div class="d-grid gap-2">
+                <button class="btn btn-primary" type="button" id="btnAddCountry" onclick="addCountry()">
+                    <i class="bi bi-floppy"></i> Agregar
+                </button>
+                <button class="btn btn-outline-warning" type="button" id="btnUpdateCountry">
+                    <i class="bi bi-arrow-counterclockwise"></i> Editar
+                </button>
+            </div>
+        </form>
+
+        <div class="table-responsive mt-4" id="tableCountries">
+            <table class="table table-striped table-hover align-middle mb-0">
+                <thead>
+                   
+            </table>
+        </div>
+        <div id="emptyState" class="text-center py-4 d-none"></div>
+    </div>
+
+    <div class="footer">
+        <button class="secondary-btn" onclick="window.location.href='/index.html'">
+            ⬅ Volver al inicio
+        </button>
+    </div>
+
+    <script src="actividad3.js"></script>
+
+</body>
+</html>
